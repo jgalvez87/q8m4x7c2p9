@@ -1,8 +1,18 @@
 {
- "actualizado": "2026-11-30T09:06:05+00:00",
- "total": 59,
+ "actualizado": "2026-11-30T22:22:15+00:00",
+ "total": 61,
  "ciudades": 20,
  "historial": [
+  {
+   "cuando": "2026-11-30T22:22:15+00:00",
+   "eventos": [
+    "[nuevo_concierto] AMSTERDAM (NLD) 3 SEP 2027",
+    "[nuevo_concierto] AMSTERDAM (NLD) 5 SEP 2027",
+    "[estado] PARIS (FRA) 13 NOV 2027 -> en_venta",
+    "[estado] PARIS (FRA) 14 NOV 2027 -> en_venta",
+    "[estado] PARIS (FRA) 14 NOV 2027 -> en_venta"
+   ]
+  },
   {
    "cuando": "2026-11-25T14:44:14+00:00",
    "eventos": [
@@ -152,6 +162,30 @@
    "enlace": "https://www.hollywoodbowl.com/events/instances/t1fn77gy/2027-08-23/the-legend-of-zelda",
    "seccion": "tickets"
   },
+  "NLD|AMSTERDAM|3 SEP 2027|8:15 PM|Concertgebouw Amsterdam": {
+   "pais": "NLD",
+   "ciudad": "AMSTERDAM",
+   "fecha": "3 SEP 2027",
+   "hora": "8:15 PM",
+   "orquesta": "Netherlands Philharmonic",
+   "sede": "Concertgebouw Amsterdam",
+   "estado": "en_venta",
+   "fecha_venta": "",
+   "enlace": "https://www.concertgebouw.nl/en/concerts/46374290-the-legend-of-zelda-40th-anniversary-concert",
+   "seccion": "tickets"
+  },
+  "NLD|AMSTERDAM|5 SEP 2027|8:15 PM|Concertgebouw Amsterdam": {
+   "pais": "NLD",
+   "ciudad": "AMSTERDAM",
+   "fecha": "5 SEP 2027",
+   "hora": "8:15 PM",
+   "orquesta": "Netherlands Philharmonic",
+   "sede": "Concertgebouw Amsterdam",
+   "estado": "en_venta",
+   "fecha_venta": "",
+   "enlace": "https://www.concertgebouw.nl/en/concerts/46374289-the-legend-of-zelda-40th-anniversary-concert",
+   "seccion": "tickets"
+  },
   "GER|FRANKFURT AM MAIN|10 SEP 2027|8 PM|Alte Oper": {
    "pais": "GER",
    "ciudad": "FRANKFURT AM MAIN",
@@ -231,9 +265,9 @@
    "hora": "8 PM",
    "orquesta": "Orchestre Colonne",
    "sede": "Philharmonie de Paris",
-   "estado": "proximamente",
-   "fecha_venta": "TBA",
-   "enlace": "",
+   "estado": "en_venta",
+   "fecha_venta": "",
+   "enlace": "https://philharmoniedeparis.fr/fr/activite/cine-concert/30248-legend-zeldatm",
    "seccion": "tickets"
   },
   "FRA|PARIS|14 NOV 2027|3 PM|Philharmonie de Paris": {
@@ -243,9 +277,9 @@
    "hora": "3 PM",
    "orquesta": "Orchestre Colonne",
    "sede": "Philharmonie de Paris",
-   "estado": "proximamente",
-   "fecha_venta": "TBA",
-   "enlace": "",
+   "estado": "en_venta",
+   "fecha_venta": "",
+   "enlace": "https://philharmoniedeparis.fr/fr/activite/cine-concert/30248-legend-zeldatm",
    "seccion": "tickets"
   },
   "FRA|PARIS|14 NOV 2027|7 PM|Philharmonie de Paris": {
@@ -255,9 +289,9 @@
    "hora": "7 PM",
    "orquesta": "Orchestre Colonne",
    "sede": "Philharmonie de Paris",
-   "estado": "proximamente",
-   "fecha_venta": "TBA",
-   "enlace": "",
+   "estado": "en_venta",
+   "fecha_venta": "",
+   "enlace": "https://philharmoniedeparis.fr/fr/activite/cine-concert/30248-legend-zeldatm",
    "seccion": "tickets"
   },
   "USA|CHICAGO, IL|22 FEB 2027|7:30 PM|Symphony Center": {
